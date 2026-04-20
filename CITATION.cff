@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Comparing Time-to-Event and Binary Outcome Methods in Clinical Trials"
+message: "If you use this repository, please cite the practicum project."
+type: software
+authors:
+  - family-names: "Boahemaah"
+    given-names: "Sandra"
+  - family-names: "Kweon-Stoneman"
+    given-names: "Charlie"
+keywords:
+  - survival analysis
+  - clinical trials
+  - simulation study
+  - censoring
+  - binary outcomes
+  - RMST
+repository-code: "https://github.com/"
+license: "All rights reserved"
